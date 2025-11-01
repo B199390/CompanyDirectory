@@ -1,0 +1,124 @@
+{
+   "companies": [
+  {
+    "id": 1,
+    "name": "TechNova Solutions",
+    "location": "Hyderabad",
+    "industry": "Information Technology",
+    "employees": 200,
+    "website": "https://technova.com"
+  },
+  {
+    "id": 2,
+    "name": "GreenField Agro Ltd",
+    "location": "Bangalore",
+    "industry": "Agriculture",
+    "employees": 150,
+    "website": "https://greenfieldagro.com"
+  },
+  {
+    "id": 3,
+    "name": "HealthPlus Pharmaceuticals",
+    "location": "Chennai",
+    "industry": "Healthcare",
+    "employees": 300,
+    "website": "https://healthpluspharma.com"
+  },
+  {
+    "id": 4,
+    "name": "EduSmart Learning Pvt Ltd",
+    "location": "Pune",
+    "industry": "Education",
+    "employees": 120,
+    "website": "https://edusmart.com"
+  },
+  {
+    "id": 5,
+    "name": "Skyline Builders",
+    "location": "Kochi",
+    "industry": "Construction",
+    "employees": 250,
+    "website": "https://skylinebuilders.com"
+  },
+  {
+    "id": 6,
+    "name": "FinCore Analytics",
+    "location": "Mumbai",
+    "industry": "Finance",
+    "employees": 180,
+    "website": "https://fincoreanalytics.com"
+  },
+  {
+    "id": 7,
+    "name": "Oceanic Travels",
+    "location": "Goa",
+    "industry": "Travel & Tourism",
+    "employees": 90,
+    "website": "https://oceanictravels.com"
+  },
+  {
+    "id": 8,
+    "name": "BrightVision Media",
+    "location": "Delhi",
+    "industry": "Marketing",
+    "employees": 130,
+    "website": "https://brightvisionmedia.com"
+  },
+  {
+    "id": 9,
+    "name": "NextGen Robotics",
+    "location": "Hyderabad",
+    "industry": "Engineering",
+    "employees": 70,
+    "website": "https://nextgenrobotics.com"
+  },
+  {
+    "id": 10,
+    "name": "EcoWorld Energy Pvt Ltd",
+    "location": "Bangalore",
+    "industry": "Renewable Energy",
+    "employees": 220,
+    "website": "https://ecoworldenergy.com"
+  },
+  {
+    "id": 11,
+    "name": "UrbanCart E-commerce",
+    "location": "Delhi",
+    "industry": "E-commerce",
+    "employees": 300,
+    "website": "https://urbancart.com"
+  },
+  {
+    "id": 12,
+    "name": "CyberSecure Systems",
+    "location": "Pune",
+    "industry": "Cybersecurity",
+    "employees": 140,
+    "website": "https://cybersecure.com"
+  },
+  {
+    "id": 13,
+    "name": "AquaFresh Beverages",
+    "location": "Chennai",
+    "industry": "Food & Beverages",
+    "employees": 110,
+    "website": "https://aquafresh.com"
+  },
+  {
+    "id": 14,
+    "name": "MediLink Diagnostics",
+    "location": "Hyderabad",
+    "industry": "Healthcare",
+    "employees": 90,
+    "website": "https://medilinkdiagnostics.com"
+  },
+  {
+    "id": 15,
+    "name": "SmartGrid Technologies",
+    "location": "Bangalore",
+    "industry": "Electrical Engineering",
+    "employees": 210,
+    "website": "https://smartgridtech.com"
+  }
+]
+}
